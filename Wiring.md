@@ -22,8 +22,8 @@ Click an image to open it at full size.
 | Signal | WT32-SC01 | Waveshare S3 3.5B |
 |---|---|---|
 | Heater relay (active **HIGH**) | GPIO **32** (header 29) | GPIO **17** (header 16) |
-| I2C SDA (sensors) | I2C_SDA (header 17, shared with touch) | GPIO **8** (header 28, shared with the on-board I2C bus) |
-| I2C SCL (sensors) | I2C_SCL (header 15, shared with touch) | GPIO **7** (header 26, shared with the on-board I2C bus) |
+| I2C SDA (sensors) | GPIO **18** (header 17, I2C_SDA, shared with touch) | GPIO **8** (header 28, shared with the on-board I2C bus) |
+| I2C SCL (sensors) | GPIO **19** (header 15, I2C_SCL, shared with touch) | GPIO **7** (header 26, shared with the on-board I2C bus) |
 | 5 V | header 1 | header 2 |
 | GND | header 5 | header 4 |
 
@@ -33,12 +33,13 @@ Header numbers follow each manufacturer's pinout. On the Waveshare board, pin 1 
 
 ## I2C devices
 
-All sensors share one I2C bus (200 ms timeout per transaction).
+The sensors share one I2C bus with the touch controller (200 ms timeout per transaction).
 
 | Device | Address | Notes |
 |---|---|---|
 | ADS1115 | `0x48` | ADDR pin to GND |
 | BMP280 | `0x76` (SDO → GND) or `0x77` (SDO → VCC) | The firmware tries both |
+| Touch controller | `0x38` (WT32-SC01, FT6336) / `0x3B` (Waveshare) | On the board; already on the bus |
 
 ## Thermistor divider (ADS1115)
 
