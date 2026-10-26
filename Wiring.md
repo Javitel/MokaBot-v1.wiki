@@ -1,18 +1,33 @@
 # Wiring
 
-> [!NOTE]
-> Drawn wiring diagrams are still a **TODO**. The connections below have been checked against a real build. If you make a diagram, please contribute it.
+The connections below have been checked against a real build.
 
 > [!CAUTION]
 > The heater runs on **mains voltage**. If you are not qualified to work with mains wiring, get help from someone who is. Use a properly rated relay or SSR, fuse it, and earth the metal parts.
+
+## Diagrams
+
+### WT32-SC01
+
+[![WT32-SC01 wiring](images/wt32-sc01-wiring.png)](images/wt32-sc01-wiring.png)
+
+### Waveshare ESP32-S3-Touch-LCD-3.5B
+
+[![Waveshare ESP32-S3-Touch-LCD-3.5B wiring](images/waveshare-s3-3.5b-wiring.png)](images/waveshare-s3-3.5b-wiring.png)
+
+Click an image to open it at full size.
 
 ## Controller pins
 
 | Signal | WT32-SC01 | Waveshare S3 3.5B |
 |---|---|---|
-| Heater relay (active **HIGH**) | GPIO **32** | GPIO **17** |
-| I2C SDA (sensors) | GPIO **21** | GPIO **8** (shared with the on-board I2C bus) |
-| I2C SCL (sensors) | GPIO **22** | GPIO **7** (shared with the on-board I2C bus) |
+| Heater relay (active **HIGH**) | GPIO **32** (header 29) | GPIO **17** (header 16) |
+| I2C SDA (sensors) | GPIO **21** (header 19) | GPIO **8** (header 28, shared with the on-board I2C bus) |
+| I2C SCL (sensors) | GPIO **22** (header 20) | GPIO **7** (header 26, shared with the on-board I2C bus) |
+| 5 V | header 1 | header 2 |
+| GND | header 5 | header 4 |
+
+Header numbers follow each manufacturer's pinout. On the Waveshare board, pin 1 is BAT (the Li-ion cell): never feed 5 V into it.
 
 **Waveshare:** the heater uses GPIO17, which is the camera VSYNC line. It is free as long as no camera is attached, and it has been tested on real hardware.
 

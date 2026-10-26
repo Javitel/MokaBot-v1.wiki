@@ -24,6 +24,6 @@ Help is very welcome on:
 - **More screens and boards.** SD-card configuration on the Waveshare board is still pending.
 - **Sharing profiles.** Brews can be saved on the device (A/B/C) but not yet exported or shared.
 - **Better boiling-point calibration.**
-- **STL files, wiring diagrams, build guides.**
+- **STL files and build guides.**
 
 Share your recipes, profiles and brew curves in Discussions or Issues.

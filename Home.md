@@ -34,7 +34,6 @@ The firmware runs on an ESP32 touch-screen board. You get an on-screen UI, a web
 
 Working on real hardware and used daily. Still missing:
 - STL files for the screen enclosures
-- Wiring diagrams for both boards (the pin tables in [[Wiring]] are taken from the firmware)
 - Step-by-step build instructions (moka pot, WT32-SC01 base, Waveshare 3.5B base)
 
 If you want to help, these are a good place to start.
