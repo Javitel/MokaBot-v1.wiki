@@ -1,7 +1,7 @@
 # Wiring
 
-> [!IMPORTANT]
-> Official wiring diagrams are still a **TODO**. The tables below come from the firmware (`src/devices/boardPins.hpp`, `src/logic/moka.cpp`). Check them against your own build, and please contribute a diagram if you make one.
+> [!NOTE]
+> Drawn wiring diagrams are still a **TODO**. The connections below have been checked against a real build. If you make a diagram, please contribute it.
 
 > [!CAUTION]
 > The heater runs on **mains voltage**. If you are not qualified to work with mains wiring, get help from someone who is. Use a properly rated relay or SSR, fuse it, and earth the metal parts.
