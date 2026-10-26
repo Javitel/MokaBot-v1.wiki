@@ -6,7 +6,7 @@ MokaBot heats a pressurised vessel with a mains heater. The firmware has several
 
 | Protection | Behaviour |
 |---|---|
-| **Over-temperature limit** | Above **135 °C** the heater is switched off and the moka goes OFF, in every mode. This is below the base's hardware thermostat (~140 °C) |
+| **Over-temperature limit** | Above **135 °C** the heater is switched off and the moka goes OFF, in every mode. This is below the base's hardware thermostat (140 °C) |
 | **Sensor disconnected** | 5 failed reads in a row, or an open or shorted thermistor, give a reading of −127. The heater is switched off. Manual power stops for good and does not restart when the reading comes back |
 | **Manual power cut-off** | Manual power switches off at boiling point (at the current ambient pressure) + cut-off, limited to ±10 °C |
 | **Manual power needs a sensor** | Manual power won't start without a valid temperature |

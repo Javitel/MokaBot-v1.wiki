@@ -30,7 +30,7 @@ The current reference pot is the **De'Longhi Alicia** (electric):
 - It has screw mounting points.
 - The heater is strong for the volume.
 - The heater is built into the aluminium base, like a kettle.
-- It has a hardware thermostat that cuts the heater at about 140 °C. MokaBot's software limit (135 °C) sits below it.
+- It has a hardware thermostat that cuts the heater at 140 °C. MokaBot's software limit (135 °C) sits below it.
 
 Other moka pots should work, but the experience may be less smooth. Ideas, STLs and support for other pots are welcome. Open an issue or a discussion.
 
