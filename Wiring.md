@@ -22,8 +22,8 @@ Click an image to open it at full size.
 | Signal | WT32-SC01 | Waveshare S3 3.5B |
 |---|---|---|
 | Heater relay (active **HIGH**) | GPIO **32** (header 29) | GPIO **17** (header 16) |
-| I2C SDA (sensors) | GPIO **21** (header 19) | GPIO **8** (header 28, shared with the on-board I2C bus) |
-| I2C SCL (sensors) | GPIO **22** (header 20) | GPIO **7** (header 26, shared with the on-board I2C bus) |
+| I2C SDA (sensors) | I2C_SDA (header 17, shared with touch) | GPIO **8** (header 28, shared with the on-board I2C bus) |
+| I2C SCL (sensors) | I2C_SCL (header 15, shared with touch) | GPIO **7** (header 26, shared with the on-board I2C bus) |
 | 5 V | header 1 | header 2 |
 | GND | header 5 | header 4 |
 
