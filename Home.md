@@ -28,7 +28,7 @@ The firmware runs on an ESP32 touch-screen board. You get an on-screen UI, a web
 | Board | Environment | Notes |
 |---|---|---|
 | WT32-SC01 (**not** the Plus) | `WT32-SC01-MOKA` | Original target |
-| Waveshare ESP32-S3-Touch-LCD-3.5B | `WAVESHARE-S3-TOUCH-LCD-3_5B-MOKA` | Has a speaker for button beeps. The heater pin is a placeholder (see [[Wiring]]) |
+| Waveshare ESP32-S3-Touch-LCD-3.5B | `WAVESHARE-S3-TOUCH-LCD-3_5B-MOKA` | Has a speaker for button beeps |
 
 ## Project status
 

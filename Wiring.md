@@ -10,11 +10,11 @@
 
 | Signal | WT32-SC01 | Waveshare S3 3.5B |
 |---|---|---|
-| Heater relay (active **HIGH**) | GPIO **32** | GPIO **17** ⚠️ placeholder |
+| Heater relay (active **HIGH**) | GPIO **32** | GPIO **17** |
 | I2C SDA (sensors) | GPIO **21** | GPIO **8** (shared with the on-board I2C bus) |
 | I2C SCL (sensors) | GPIO **22** | GPIO **7** (shared with the on-board I2C bus) |
 
-**Waveshare:** `PIN_HEATER = 17` is a placeholder and the build prints a warning about it. GPIO17 is the camera VSYNC line, which is free when no camera is attached. Set it in `src/devices/boardPins.hpp` to the GPIO your relay is wired to.
+**Waveshare:** the heater uses GPIO17, which is the camera VSYNC line. It is free as long as no camera is attached, and it has been tested on real hardware.
 
 ## I2C devices
 
